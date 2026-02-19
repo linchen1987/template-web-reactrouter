@@ -1,79 +1,38 @@
-# Welcome to React Router!
+# Template Web
 
-A modern, production-ready template for building full-stack React applications using React Router.
+A modern [React Router 7](https://reactrouter.com/) starter template pre-configured with [Tailwind CSS v4](https://tailwindcss.com/) and [Shadcn UI](https://ui.shadcn.com/) components.
 
 ## Features
 
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
+- ⚛️ **React Router 7** - The latest version of React Router with full-stack capabilities.
+- 🎨 **Tailwind CSS v4** - The latest version of the utility-first CSS framework.
+- 🧩 **Shadcn UI** - Reusable components built using Radix UI and Tailwind CSS.
+- 🌓 **Dark Mode** - Built-in light and dark mode support.
+- 🔔 **Sonner** - An opinionated toast component for React.
+- ⚡️ **Vite** - Fast local development experience.
+- 📱 **Responsive** - Mobile-first design principles.
+- ☁️ **Cloudflare Ready** - Pre-configured for deployment on Cloudflare Pages/Workers.
+
+## Tech Stack
+
+- **Framework:** [React Router 7](https://reactrouter.com/)
+- **Styling:** [Tailwind CSS v4](https://tailwindcss.com/)
+- **UI Components:** [Shadcn UI](https://ui.shadcn.com/) (Radix UI)
+- **Icons:** [Lucide React](https://lucide.dev/)
+- **State Management:** React Hooks
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **Deployment:** [Cloudflare Pages](https://pages.cloudflare.com/)
 
 ## Getting Started
 
-### Installation
-
-Install the dependencies:
-
-```bash
-npm install
-```
-
-### Development
-
-Start the development server with HMR:
+First, run the development server:
 
 ```bash
 npm run dev
+# or
+pnpm dev
 ```
 
-Your application will be available at `http://localhost:5173`.
+Open [http://localhost:5173](http://localhost:5173) with your browser to see the result.
 
-## Previewing the Production Build
-
-Preview the production build locally:
-
-```bash
-npm run preview
-```
-
-## Building for Production
-
-Create a production build:
-
-```bash
-npm run build
-```
-
-## Deployment
-
-Deployment is done using the Wrangler CLI.
-
-To build and deploy directly to production:
-
-```sh
-npm run deploy
-```
-
-To deploy a preview URL:
-
-```sh
-npx wrangler versions upload
-```
-
-You can then promote a version to production after verification or roll it out progressively.
-
-```sh
-npx wrangler versions deploy
-```
-
-## Styling
-
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
-
----
-
-Built with ❤️ using React Router.
+You can start editing the page by modifying `app/routes/home.tsx`. The page auto-updates as you edit the file.
